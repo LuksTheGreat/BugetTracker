@@ -1,0 +1,20 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    android:layout_marginHorizontal="8dp"
+    app:cardBackgroundColor="@color/dark_grey"
+    app:cardCornerRadius="12dp"
+    app:strokeColor="@color/cyan"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/txtTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textColor="@color/white" android:textSize="16sp" />
+        <TextView android:id="@+id/txtAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/cyan" android:textStyle="bold" android:textSize="16sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
